@@ -1,2 +1,2 @@
 # NucleusImage
-NucleusImage training recipe
+NucleusImage training recipe (coming soon ...)
